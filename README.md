@@ -200,3 +200,17 @@ If recipes cannot be loaded due to network issues, the application displays a cl
 5. Go to MyRecipes screen and view the created recipe.
 6. Edit or Delete the recipe.
 7. Like or Unlike a recipe from a another user.
+
+---
+# Pre-filled data:
+The application has registered two users for testing:
+
+### user 1:
+email: pavel@abv.bg
+password: 123456
+
+### user 2:
+email: mitko@abv.bg
+password: 123456
+
+The have 5 listings in total with some likes between eachother.
