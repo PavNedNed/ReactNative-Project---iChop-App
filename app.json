@@ -45,7 +45,12 @@
           "barcodeScannerEnabled": false
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "13b0480d-3c60-471f-ab9e-5e1eed4bf1e5"
+      }
+    }
   }
 }
 

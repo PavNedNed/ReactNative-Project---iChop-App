@@ -39,3 +39,10 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Ignore exact file or folder named "credentials" anywhere in the repo
+credentials
+credentials/
+
+# Ignore credentials.json anywhere in the repo
+credentials.json
